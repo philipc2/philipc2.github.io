@@ -8,15 +8,16 @@ header:
   overlay_filter: 0.1
 ---
 
-## About
+## About Me
 
-I'm a **R&D Computer Scientist** with the Real Time Data Processing organization at [Sandia National Laboratories](https://www.sandia.gov/). 
+I'm an **R&D Computer Scientist** at [Sandia National Laboratories](https://www.sandia.gov/) working on real-time data processing and analytical tools for space-based remote sensing and ground systems. I build modern, high-performance Python software for visualization and analysis while improving the accuracy and speed of critical real-time algorithms.
 
-I've previously worked as a **Scientific Software Engineer** with the [GeoCAT](https://geocat.ucar.edu/) team at the [NSF National Center for Atmospheric Research](https://ncar.ucar.edu/), where I developed [UXarray](https://github.com/UXARRAY/uxarray), a Python library designed for analyzing and visualizing unstructured-grid datasets.
 
-My work centers on harnessing Python's versatility in scientific computing to enable sophisticated analyses without sacrificing performance. By integrating modern, high-performance libraries such as Numba, Dask, and CuPy, as well as targeted extensions written in C++ and CUDA, I create intuitive, scalable Python APIs suitable for environments ranging from individual workstations to high-performance computing clusters.
+Previously, I was a **Scientific Software Engineer** with the [GeoCAT](https://geocat.ucar.edu/) team at the [NSF National Center for Atmospheric Research](https://ncar.ucar.edu/). There, I helped developed [UXarray](https://github.com/UXARRAY/uxarray), a Python library for analyzing and visualizing unstructured-grid datasets.
 
-Collaboration is central to my approach. I partner closely with engineers, researchers, and domain experts, effectively bridging scientific rigor with robust software engineering. My primary goal is to transform complex geoscientific challenges into accessible, user-centric tools, simplifying data ingestion and enabling interactive visualizations, allowing researchers to fully focus on discovery.
+Most of my work focuses on writing scientific Python that stays easy to work with without giving up speed. That usually means pairing libraries like Numba, Dask, and CuPy with targeted C++ and CUDA extensions, and designing APIs that scale from a local workstation up to an HPC cluster.
+
+I enjoy working closely with researchers, engineers, and domain experts on the practical side of scientific software, whether that means streamlining data ingestion, building interactive visualizations, or turning rough workflows into tools people can rely on.
 
 
 
